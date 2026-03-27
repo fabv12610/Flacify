@@ -1,0 +1,10 @@
+# Spotify API Handler
+spotapi==2.26.0
+requests==2.33.0
+
+# Soulseek Library / Nicotine+ Engine Dependencies
+semidbm==0.5.1
+mutagen==1.47.0
+
+# (Optional) For keeping passwords hidden in a .env file
+python-dotenv==1.2.2
